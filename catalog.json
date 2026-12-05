@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "formax.organic-noise",
+      "name": {
+        "es": "Ruido orgánico",
+        "en": "Organic noise"
+      },
+      "version": "1.0.0",
+      "description": {
+        "es": "Rugosidad natural para rocas, troncos o terreno, y suavizado. Las costuras no se abren.",
+        "en": "Natural roughness for rocks, trunks or terrain, and smoothing. Seams stay closed."
+      },
+      "author": "ForMax",
+      "permissions": [
+        "scene:read",
+        "scene:write"
+      ],
+      "files": [
+        {
+          "path": "main.js",
+          "url": "https://raw.githubusercontent.com/jscode-es/formax-plugins/main/plugins/formax.organic-noise/main.js",
+          "sha256": "eae6b1e74f84bf02215c0613a8cdb078d8ff28770afeb17a6a6abfb747319168",
+          "size": 5528
+        },
+        {
+          "path": "plugin.json",
+          "url": "https://raw.githubusercontent.com/jscode-es/formax-plugins/main/plugins/formax.organic-noise/plugin.json",
+          "sha256": "150ba606f4fc5fa39047d42c78c1c3ecf2ffda78ef827b833e8ca7fca56ae008",
+          "size": 780
+        }
+      ]
+    }
+  ]
+}
